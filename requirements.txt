@@ -1,0 +1,11 @@
+diffusers==0.30.0
+torch>=2.0.0
+torchvision
+transformers>=4.30.0
+accelerate
+safetensors
+opencv-python-headless
+Pillow
+gradio>=4.0.0
+numpy
+

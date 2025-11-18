@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+.eggs/
+dist/
+build/
+*.log
+.DS_Store
+.idea/
+.vscode/
+# Model files (too large for git)
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.bin
+models/sd-base/
+models/controlnet/diffusion_pytorch_model.safetensors
+outputs/
+temp/
+*.tmp
+
